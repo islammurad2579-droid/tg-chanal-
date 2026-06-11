@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MARUF EMPIRE | Your Digital Empire Starts Here</title>
+  <meta name="description" content="MARUF EMPIRE - The Ultimate Hub For VPN Services, Proxy Services, Telegram Resources, Instagram Methods, WhatsApp Methods & Premium Digital Content.">
+  <!-- Google Fonts + Tailwind + Framer Motion CDN (for quick prototyping) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom override for luxury theme -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0A0A0F;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, .logo-font, .orbitron {
+      font-family: 'Orbitron', monospace;
+    }
+    
+    /* cyber glassmorphism + neon glow */
+    .glass-card {
+      background: rgba(10, 10, 20, 0.65);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      border-radius: 2rem;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.5), 0 0 12px rgba(0, 180, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+    
+    .glass-card:hover {
+      border-color: rgba(255, 215, 0, 0.6);
+      box-shadow: 0 25px 40px -12px black, 0 0 20px rgba(0, 230, 255, 0.4);
+      transform: translateY(-4px);
+    }
+    
+    .neon-gold-text {
+      text-shadow: 0 0 5px #FFD966, 0 0 12px #FFB347, 0 0 20px rgba(255, 200, 0, 0.4);
+    }
+    
+    .neon-blue-border {
+      box-shadow: 0 0 8px #00e0ff, 0 0 1px #0099ff;
+      border: 1px solid rgba(0, 224, 255, 0.5);
+    }
+    
+    .btn-gold {
+      background: linear-gradient(135deg, #F9B713 0%, #D4AF37 100%);
+      box-shadow: 0 4px 15px rgba(218, 165, 32, 0.4);
+      transition: all 0.2s ease;
+    }
+    
+    .btn-gold:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 25px rgba(218, 165, 32, 0.6);
+    }
+    
+    .btn-neon {
+      background: linear-gradient(95deg, #0B1E33, #04121f);
+      border: 1px solid #00ccff;
+      box-shadow: 0 0 10px rgba(0, 204, 255, 0.3);
+      transition: all 0.2s;
+    }
+    
+    .btn-neon:hover {
+      box-shadow: 0 0 18px #00ccff;
+      border-color: #ffdd55;
+    }
+    
+    .floating-telegram {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 1000;
+      background: #1E96EB;
+      padding: 0.9rem 1.2rem;
+      border-radius: 4rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      box-shadow: 0 0 20px #1E96EB;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .floating-telegram:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #2aabff;
+    }
+    
+    /* custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0a0a10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 8px;
+    }
+    
+    .hero-particles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 20% 40%, rgba(0,40,60,0.5) 0%, #000000 90%);
+      z-index: 0;
+    }
+    
+    @keyframes float {
+      0% { transform: translateY(0px) translateX(0); opacity: 0.3; }
+      100% { transform: translateY(-30px) translateX(15px); opacity: 0.9; }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="text-gray-200">
+
+  <!-- FIXED TELEGRAM FLOATING BUTTON -->
+  <a href="https://t.me/teammmontopallways" target="_blank" class="floating-telegram text-white no-underline">
+    <i class="fab fa-telegram-plane text-xl"></i> Join Telegram
+  </a>
+
+  <!-- HEADER with telegram join -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-black/40 border-b border-gold-500/40 shadow-lg">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center flex-wrap">
+      <div class="flex items-center gap-3">
+        <!-- Logo area: simulated with glow + imperial mark -->
+        <div class="relative w-12 h-12 rounded-full bg-gradient-to-tr from-yellow-500 to-amber-700 flex items-center justify-center shadow-lg" style="box-shadow: 0 0 15px gold;">
+          <span class="text-black font-bold text-2xl orbitron">ME</span>
+        </div>
+        <div>
+          <h1 class="text-2xl orbitron font-bold tracking-wider bg-gradient-to-r from-yellow-300 to-amber-400 bg-clip-text text-transparent">MARUF EMPIRE</h1>
+          <p class="text-[10px] text-gray-400 -mt-1">Digital Empire</p>
+        </div>
+      </div>
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#home" class="hover:text-yellow-400 transition">Home</a>
+        <a href="#services" class="hover:text-yellow-400">Services</a>
+        <a href="#marketplace" class="hover:text-yellow-400">Marketplace</a>
+        <a href="#vip" class="hover:text-yellow-400">VIP</a>
+        <a href="#blog" class="hover:text-yellow-400">Blog</a>
+        <a href="#contact" class="hover:text-yellow-400">Contact</a>
+      </div>
+      <div>
+        <a href="https://t.me/teammmontopallways" target="_blank" class="bg-[#1E96EB] px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2 shadow-md hover:shadow-neon transition">
+          <i class="fab fa-telegram-plane"></i> Join Channel
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (full screen) -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div class="hero-particles"></div>
+      <!-- animated cyber bg effect -->
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDQwIDQwIj48cGF0aCBmaWxsPSIjMjIyIiBkPSJNMjAgMjBhMTAgMTAgMCAwIDEgMjAgMCAxMCAxMCAwIDAgMSAtMjAgMHoiLz48L3N2Zz4=') opacity-20"></div>
+      <div class="container mx-auto px-6 text-center relative z-10">
+        <!-- Logo with glowing -->
+        <div class="inline-block mb-6 relative">
+          <div class="w-36 h-36 mx-auto rounded-full bg-gradient-to-br from-black via-yellow-900 to-amber-500 flex items-center justify-center shadow-2xl animate-pulse" style="box-shadow: 0 0 45px #ffbf00, 0 0 20px cyan;">
+            <span class="text-6xl orbitron font-black text-white drop-shadow-lg">ME</span>
+          </div>
+          <div class="absolute -inset-4 rounded-full blur-xl bg-yellow-600/30 -z-10"></div>
+        </div>
+        <h2 class="text-4xl md:text-7xl font-bold orbitron mt-6"><span class="neon-gold-text">WELCOME TO MARUF EMPIRE</span></h2>
+        <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mt-6 leading-relaxed">The Ultimate Hub For VPN Services, Proxy Services, Telegram Resources, Instagram Methods, WhatsApp Methods & Premium Digital Content.</p>
+        <div class="flex flex-wrap justify-center gap-5 mt-10">
+          <a href="https://t.me/teammmontopallways" target="_blank" class="btn-gold px-8 py-4 rounded-full text-black font-bold text-lg flex items-center gap-2 transition-all"><i class="fab fa-telegram"></i> Join Telegram Channel</a>
+          <a href="#services" class="btn-neon px-8 py-4 rounded-full text-cyan-300 font-semibold text-lg border border-cyan-400">Explore Services</a>
+          <a href="#vip" class="bg-gradient-to-r from-amber-700 to-yellow-600 px-8 py-4 rounded-full text-black font-bold text-lg">Become VIP</a>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-0 right-0 text-center text-yellow-500 animate-bounce">
+        <i class="fas fa-chevron-down text-2xl"></i>
+      </div>
+    </section>
+
+    <!-- 2. TELEGRAM COMMUNITY SECTION (most important) -->
+    <section class="py-20 bg-black/40 relative">
+      <div class="container mx-auto px-6">
+        <div class="glass-card p-8 md:p-12 text-center max-w-5xl mx-auto">
+          <i class="fab fa-telegram text-6xl text-[#1E96EB] mb-4"></i>
+          <h2 class="text-4xl orbitron font-bold text-yellow-400">OFFICIAL TELEGRAM COMMUNITY</h2>
+          <p class="text-gray-300 mt-4 text-xl">Join 3000+ Digital Warriors · Daily Updates · Premium Resources · VIP Announcements</p>
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-5 my-8 text-left">
+            <div class="flex items-center gap-2"><i class="fas fa-bolt text-yellow-500"></i><span>Latest Updates</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-gem text-cyan-400"></i><span>Premium Resources</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-chart-line text-green-400"></i><span>Daily Methods</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-lock text-red-400"></i><span>Exclusive Content</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-crown text-amber-400"></i><span>VIP Announcements</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-users text-blue-400"></i><span>Community Support</span></div>
+          </div>
+          <a href="https://t.me/teammmontopallways" target="_blank" class="inline-block bg-gradient-to-r from-[#1E96EB] to-[#0f6ab4] px-12 py-4 rounded-full text-white font-bold text-xl shadow-xl transition hover:scale-105"><i class="fab fa-telegram-plane mr-2"></i> JOIN TELEGRAM NOW →</a>
+          <p class="text-xs text-gray-400 mt-6">Official Channel: t.me/teammmontopallways</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION premium cards -->
+    <section id="services" class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-5xl orbitron font-bold"><span class="text-yellow-400">Elite</span> Digital Services</h2>
+          <div class="w-24 h-1 bg-gradient-to-r from-yellow-500 to-cyan-500 mx-auto mt-4"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- VPN Services Card -->
+          <div class="glass-card p-6">
+            <i class="fas fa-shield-alt text-4xl text-cyan-400"></i>
+            <h3 class="text-2xl font-bold mt-4">VPN Services</h3>
+            <ul class="mt-3 space-y-2 text-gray-300"><li>✓ Premium VPN</li><li>✓ Fast VPN</li><li>✓ Gaming VPN</li><li>✓ Streaming VPN</li></ul>
+          </div>
+          <div class="glass-card p-6">
+            <i class="fas fa-network-wired text-4xl text-yellow-400"></i>
+            <h3 class="text-2xl font-bold mt-4">Proxy Services</h3>
+            <ul class="mt-3 space-y-2 text-gray-300"><li>✓ Residential Proxy</li><li>✓ Mobile Proxy</li><li>✓ Dedicated Proxy</li><li>✓ Rotating Proxy</li></ul>
+          </div>
+          <div class="glass-card p-6">
+            <i class="fas fa-database text-4xl text-green-400"></i>
+            <h3 class="text-2xl font-bold mt-4">Digital Resources</h3>
+            <ul class="mt-3 space-y-2 text-gray-300"><li>✓ Telegram Resources</li><li>✓ Instagram Methods</li><li>✓ WhatsApp Methods</li><li>✓ Social Media Guides</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED METHODS SECTION -->
+    <section class="py-20 bg-gradient-to-b from-black to-indigo-950/30">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl orbitron font-bold text-center"><span class="text-cyan-400">Premium</span> Methods & Tutorials</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+          <div class="bg-gray-900/60 rounded-2xl p-5 border border-yellow-500/30 backdrop-blur hover:scale-105 transition"><i class="fab fa-instagram text-3xl text-pink-500"></i><h3 class="text-xl font-bold mt-2">Instagram Growth</h3><p class="text-gray-400 text-sm">Secret engagement methods, reels algo.</p></div>
+          <div class="bg-gray-900/60 rounded-2xl p-5 border border-cyan-500/30 backdrop-blur hover:scale-105"><i class="fab fa-whatsapp text-3xl text-green-500"></i><h3 class="text-xl font-bold mt-2">WhatsApp Marketing</h3><p class="text-gray-400 text-sm">Broadcast, automation, lead gen tricks.</p></div>
+          <div class="bg-gray-900/60 rounded-2xl p-5 border border-yellow-500/30 backdrop-blur hover:scale-105"><i class="fas fa-laptop-code text-3xl text-purple-400"></i><h3 class="text-xl font-bold mt-2">VPN Mastery</h3><p class="text-gray-400 text-sm">Setup, bypass geo, private browsing.</p></div>
+          <div class="bg-gray-900/60 rounded-2xl p-5 border border-cyan-500/30 backdrop-blur hover:scale-105"><i class="fab fa-telegram text-3xl text-blue-400"></i><h3 class="text-xl font-bold mt-2">Telegram Bots</h3><p class="text-gray-400 text-sm">Automation, channels, growth hacks.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. VIP MEMBERSHIP SECTION -->
+    <section id="vip" class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center"><h2 class="text-5xl orbitron font-bold text-amber-400">👑 VIP MEMBERSHIP 👑</h2><p class="text-gray-300 mt-2">Unlock The Full Arsenal</p></div>
+        <div class="grid md:grid-cols-3 gap-8 mt-12">
+          <div class="glass-card p-8 text-center"><i class="fas fa-user text-3xl text-gray-400"></i><h3 class="text-2xl font-bold mt-3">Free Member</h3><p class="text-gray-400">Basic Access</p><ul class="mt-4 text-sm"><li>✓ Limited Resources</li><li>✗ VIP Support</li></ul></div>
+          <div class="glass-card p-8 border-yellow-500 shadow-gold relative transform scale-105"><i class="fas fa-gem text-3xl text-yellow-500"></i><h3 class="text-2xl font-bold mt-3">VIP Member</h3><p class="text-amber-300">Premium Access</p><ul class="mt-4"><li>✓ Exclusive Content</li><li>✓ Priority Support</li><li>✓ VIP Access</li></ul><a href="#" class="btn-gold inline-block mt-6 px-6 py-2 rounded-full text-black">Upgrade</a></div>
+          <div class="glass-card p-8 text-center"><i class="fas fa-crown text-3xl text-cyan-400"></i><h3 class="text-2xl font-bold mt-3">Premium Member</h3><p class="text-cyan-300">Elite Benefits</p><ul class="mt-4"><li>✓ All Resources</li><li>✓ 1-on-1 Consulting</li><li>✓ Lifetime Discounts</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DIGITAL MARKETPLACE preview -->
+    <section id="marketplace" class="py-20 bg-black/60">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl orbitron font-bold text-center">🛒 DIGITAL MARKETPLACE</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+          <div class="bg-gray-800/50 rounded-2xl p-4"><img src="https://placehold.co/400x200/0a0a1a/gold?text=VPN+Premium" class="rounded-xl"><h3 class="font-bold mt-3">Fast VPN 1 Month</h3><p class="text-yellow-400">$9.99</p><button class="mt-2 bg-yellow-600 px-4 py-1 rounded-full text-sm">Add to Cart</button></div>
+          <div class="bg-gray-800/50 rounded-2xl p-4"><img src="https://placehold.co/400x200/0a0a1a/cyan?text=Residential+Proxy" class="rounded-xl"><h3 class="font-bold mt-3">Residential Proxy</h3><p class="text-yellow-400">$19.99</p><button class="mt-2 bg-yellow-600 px-4 py-1 rounded-full">Buy Now</button></div>
+          <div class="bg-gray-800/50 rounded-2xl p-4"><img src="https://placehold.co/400x200/0a0a1a/gold?text=Instagram+Method" class="rounded-xl"><h3 class="font-bold mt-3">IG Secret Method</h3><p class="text-yellow-400">$29.99</p></div>
+          <div class="bg-gray-800/50 rounded-2xl p-4"><img src="https://placehold.co/400x200/0a0a1a/cyan?text=VIP+Membership" class="rounded-xl"><h3 class="font-bold mt-3">VIP Monthly Pass</h3><p class="text-yellow-400">$49.99</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PAYMENT SECTION + VERIFICATION -->
+    <section class="py-16">
+      <div class="container mx-auto px-6 text-center glass-card p-8 max-w-5xl">
+        <h3 class="text-3xl font-bold">Secure Payments</h3>
+        <div class="flex flex-wrap justify-center gap-8 mt-8 text-3xl"><i class="fab fa-btc text-yellow-500"></i><span class="text-xl">bKash</span><span class="text-xl">Nagad</span><span class="text-xl">Rocket</span><i class="fab fa-binance text-yellow-400"></i><span class="text-xl">USDT</span></div>
+        <p class="text-gray-300 mt-6">Payment Verification · Order Tracking · Transaction History</p>
+      </div>
+    </section>
+
+    <!-- 8. USER DASHBOARD preview + register/login -->
+    <section class="py-10 px-6">
+      <div class="max-w-4xl mx-auto bg-black/50 rounded-3xl p-8 border border-gray-700">
+        <div class="flex flex-wrap gap-4 justify-between items-center"><h3 class="text-2xl font-bold"><i class="fas fa-user-circle text-cyan-400"></i> User Dashboard</h3><div><button class="bg-amber-600 px-5 py-2 rounded-full">Register</button><button class="ml-3 border px-5 py-2 rounded-full">Login</button></div></div>
+        <p class="text-gray-400 mt-4">Manage profile, view orders, download digital products, access VIP content & more.</p>
+      </div>
+    </section>
+
+    <!-- 9. BLOG SYSTEM preview -->
+    <section id="blog" class="py-16 bg-black/40">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl orbitron font-bold mb-8">📰 Latest From Empire Blog</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="glass-card p-5"><i class="fas fa-vpn text-cyan-400 text-3xl"></i><h4 class="font-bold text-xl mt-2">Top 5 VPN for 2026</h4><p class="text-sm text-gray-300">Security & speed comparison</p><div class="mt-3 text-yellow-300">Read more →</div></div>
+          <div class="glass-card p-5"><i class="fab fa-instagram text-pink-400 text-3xl"></i><h4 class="font-bold text-xl mt-2">Instagram Algorithm Hacks</h4><p class="text-gray-300">Reach millions organically</p></div>
+          <div class="glass-card p-5"><i class="fab fa-telegram text-blue-400 text-3xl"></i><h4 class="font-bold text-xl mt-2">Telegram Growth Strategy</h4><p class="text-gray-300">Build your empire</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. TESTIMONIALS -->
+    <section class="py-16">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-4xl orbitron font-bold">Trusted by Digital Warriors</h2>
+        <div class="grid md:grid-cols-3 gap-8 mt-12">
+          <div class="glass-card p-6"><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><p class="mt-3">“MARUF EMPIRE gave me access to exclusive methods — boosted my telegram income!”</p><p class="text-amber-400 mt-2">— @TheAgent</p></div>
+          <div class="glass-card p-6"><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><p class="mt-3">“Best proxy & VPN service plus insane WhatsApp methods. HIGHLY RECOMMEND.”</p><p class="text-amber-400">— Sarah K.</p></div>
+          <div class="glass-card p-6"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><p class="mt-3">“Premium support and active Telegram community is like gold. Empire feels royal!”</p><p class="text-amber-400">— Rafi_hk</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ ACCORDION section -->
+    <section class="py-16 bg-gray-950/50">
+      <div class="container mx-auto px-6 max-w-4xl">
+        <h2 class="text-4xl font-bold orbitron text-center">Frequently Asked</h2>
+        <div class="space-y-4 mt-10">
+          <div class="border-b border-yellow-800 p-4"><button class="flex justify-between w-full text-left text-xl font-semibold">How to join VIP? <i class="fas fa-chevron-down"></i></button><div class="text-gray-400 mt-2">Join Telegram channel & upgrade via VIP dashboard using bKash/USDT.</div></div>
+          <div class="border-b border-yellow-800 p-4"><button class="flex justify-between w-full text-left text-xl font-semibold">Are the methods updated?<i class="fas fa-chevron-down"></i></button><div class="text-gray-400 mt-2">Yes! Weekly updates inside the telegram community + VIP vault.</div></div>
+          <div class="border-b border-yellow-800 p-4"><button class="flex justify-between w-full text-left text-xl font-semibold">Is proxy service residential?<i class="fas fa-chevron-down"></i></button><div class="text-gray-400 mt-2">Absolutely, rotating residential & mobile proxies available.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. CONTACT SECTION with corrected WhatsApp and Email -->
+    <section id="contact" class="py-20">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-5xl orbitron font-bold text-yellow-400">Contact The Empire</h2>
+        <div class="flex justify-center flex-wrap gap-10 mt-10">
+          <!-- Telegram Contact: still using channel link but also support contact -->
+          <a href="https://t.me/teammmontopallways" target="_blank" class="bg-[#1E96EB] px-10 py-4 rounded-full text-white text-xl flex items-center gap-3 transition hover:scale-105"><i class="fab fa-telegram"></i> Telegram Support</a>
+          <!-- WhatsApp: CORRECT NUMBER +8801731089351 -->
+          <a href="https://wa.me/8801731089351" target="_blank" class="bg-green-600 px-10 py-4 rounded-full text-white text-xl flex items-center gap-3 transition hover:scale-105"><i class="fab fa-whatsapp"></i> WhatsApp: +8801731089351</a>
+          <!-- Email: CORRECT islammurad2579@gmail.com -->
+          <a href="mailto:islammurad2579@gmail.com" class="bg-gray-700 px-10 py-4 rounded-full text-white text-xl flex items-center gap-3 transition hover:scale-105"><i class="fas fa-envelope"></i> islammurad2579@gmail.com</a>
+        </div>
+        <div class="mt-8 text-gray-300 text-sm">For business inquiries, support & VIP access — reach out directly.</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. FOOTER with telegram link & contact info -->
+  <footer class="border-t border-yellow-800/50 py-12 bg-black/80">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div><div class="text-2xl orbitron font-bold text-yellow-400">MARUF EMPIRE</div><p class="text-gray-400 text-sm mt-2">Your digital empire starts here</p><a href="https://t.me/teammmontopallways" class="inline-block mt-3 text-blue-400"><i class="fab fa-telegram"></i> t.me/teammmontopallways</a><p class="text-xs text-gray-500 mt-2"><i class="fab fa-whatsapp"></i> +8801731089351<br><i class="fas fa-envelope"></i> islammurad2579@gmail.com</p></div>
+      <div><h4 class="font-bold text-lg">Quick Links</h4><ul class="space-y-2 mt-2"><li><a href="#home" class="hover:text-yellow-400">Home</a></li><li><a href="#services">Services</a></li><li><a href="#marketplace">Marketplace</a></li><li><a href="#vip">VIP Membership</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4 class="font-bold">Digital Empire</h4><ul class="text-sm"><li>VPN & Proxy</li><li>Telegram Resources</li><li>Instagram & WhatsApp Methods</li><li>Premium Community</li></ul></div>
+      <div><h4 class="font-bold">Join The Empire</h4><a href="https://t.me/teammmontopallways" target="_blank" class="btn-gold inline-block mt-3 px-5 py-2 rounded-full text-black font-semibold">Join Telegram →</a><div class="mt-4"><a href="https://wa.me/8801731089351" class="text-green-400 block text-sm"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a></div></div>
+    </div>
+    <div class="text-center text-gray-500 text-xs mt-10 border-t border-gray-800 pt-6">© 2026 MARUF EMPIRE — All Rights Reserved. Power, Security, Royal Empire.</div>
+  </footer>
+
+  <!-- scroll reveal effect -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0px)';
+        }
+      });
+    }, {threshold: 0.1});
+    document.querySelectorAll('.glass-card, .bg-gray-800\\/50, .bg-gray-900\\/60, .glass-card').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
